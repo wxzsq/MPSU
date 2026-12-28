@@ -10,7 +10,7 @@
 
 ## 在独立副本生成链接证据
 
-按[部署手册](../../docs/deployment_guide.md)设置 VOLEPSI_PREFIX 和动态库路径。在仓库根运行以下命令，确保使用本轮新建的构建目录。
+按[部署手册](../../docs/deployment_guide.md)设置 VOLEPSI_PREFIX 和动态库路径。在仓库根运行以下命令，确保使用本轮新建的构建目录。当前 CMake 已指定随仓头文件路径。检索依赖时同时检查 main 和 mpsu_core 两个目标。
 
 ```bash
 set -eu
@@ -18,12 +18,11 @@ out=$(mktemp -d)
 cmake -S . -B "$out" -DCMAKE_BUILD_TYPE=Release \
   -DCMAKE_PREFIX_PATH="$VOLEPSI_PREFIX" \
   -DvolePSI_DIR="$VOLEPSI_PREFIX/lib/cmake/volePSI" \
-  -DCMAKE_CXX_FLAGS="-I\"$PWD/volepsi\"" \
   -DCMAKE_EXE_LINKER_FLAGS="-Wl,-Map=$out/main.map"
 cmake --build "$out" --target main -j4
 sed '/Merging program properties/q; /Discarded input sections/q' "$out/main.map" \
   | grep -E 'lib(bitpolymul|macoro)\.a\(' || true
-find "$out/CMakeFiles/main.dir" -name '*.o.d' -exec grep -hoE 'macoro/[a-zA-Z0-9_./-]+\.h' {} + | sort -u
+find "$out/CMakeFiles/main.dir" "$out/CMakeFiles/mpsu_core.dir" -name '*.o.d' -exec grep -hoE 'macoro/[a-zA-Z0-9_./-]+\.h' {} + | sort -u
 nm --defined-only -C "$out/main" | grep -F -c 'macoro::sync_wait' || true
 readelf -d "$out/main" | grep NEEDED
 sha256sum "$VOLEPSI_PREFIX/lib/libbitpolymul.a" "$VOLEPSI_PREFIX/lib/libmacoro.a"
