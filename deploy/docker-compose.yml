@@ -1,0 +1,12 @@
+services:
+  mpsu:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=512m,mode=1777
+    init: true
+    cap_drop:
+      - ALL

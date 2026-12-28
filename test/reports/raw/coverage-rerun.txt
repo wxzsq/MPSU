@@ -1,0 +1,15 @@
+WSL 2 / Ubuntu 22.04.5 / g++ 11.5.0 / gcov-11
+FOCAL_COMPAT=OFF JOBS=3 bash test/coverage/run.sh
+PASS  U1  block / bitset / CSV
+PASS  U2  permutation
+PASS  U3  circuit gate counts
+PASS  U4  LowMC round trip
+PASS  U5  share correlation / all roles
+ALL,317,1588,19.96
+PASS  C1  shuffle reconstruction: 256 slots
+PASS  C2  directional triple lengths
+PASS  C3  mq-ssPMT: 512 members + 512 nonmembers
+PASS  C4  MPSUParty: leader exact / clients empty
+ALL,733,1588,46.16
+PASS  overlap   k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+ALL,832,1588,52.39

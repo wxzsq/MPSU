@@ -1,0 +1,14 @@
+source,hit,executable,percent
+src/circuit/Circuit.cpp,40,40,100.00
+src/circuit/TripleGen.cpp,26,57,45.61
+src/common/util.cpp,15,20,75.00
+src/lowMC/LowMC.cpp,157,275,57.09
+src/lowMC/lowmcDecGmw.cpp,87,89,97.75
+src/mpso/MPSI.cpp,0,324,0.00
+src/mpso/MPSU.cpp,185,388,47.68
+src/mpso/main.cpp,0,165,0.00
+src/mpso/mqssPMT.cpp,19,19,100.00
+src/mpso/ssVODM.cpp,75,77,97.40
+src/shuffle/MShuffle.cpp,56,58,96.55
+src/shuffle/ShareCorrelationGen.cpp,73,76,96.05
+ALL,733,1588,46.16

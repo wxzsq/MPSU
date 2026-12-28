@@ -1,0 +1,23 @@
+PASS  C1  shuffle reconstruction: 256 slots
+PASS  C2  directional triple lengths
+PASS  C3  mq-ssPMT: 512 members + 512 nonmembers
+P2 communication cost = 6.07173 MB
+P3 communication cost = 6.04047 MB
+add element to union: 2048
+add element to union: 2050
+P1 communication cost = 6.10299 MB
+Label                         Time (ms)  diff (ms)
+__________________________________
+connect done                        0.0      0.000
+lowMC encrypt done               1714.9   1714.904  *********
+construct okvs done              1719.4      4.492  **
+mqssPMT done                     5618.9   3899.465  **********
+compute MAC done                 5618.9      0.005
+random ot done                   5649.7     30.810  ****
+mshuffle done                    5651.5      1.866  *
+recv share done                  5651.8      0.289
+reconstruct done                 5652.0      0.165
+check MAC and output done        5652.5      0.467
+end                              5652.5      0.014
+
+PASS  C4  MPSUParty: leader exact / clients empty

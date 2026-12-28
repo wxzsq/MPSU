@@ -1,0 +1,74 @@
+﻿项目,相对路径,开头许可文字检查,与已安装文件字节一致,应用源文件直接或间接包含,固定版本链接
+macoro,macoro/async_scope.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/async_scope.h
+macoro,macoro/awaiter.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/awaiter.h
+macoro,macoro/barrier.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/barrier.h
+macoro,macoro/blocking.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/blocking.h
+macoro,macoro/channel.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/channel.h
+macoro,macoro/channel_spsc.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/channel_spsc.h
+macoro,macoro/coro_frame.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/coro_frame.h
+macoro,macoro/coroutine_handle.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/coroutine_handle.h
+macoro,macoro/detail/manual_lifetime.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/manual_lifetime.h
+macoro,macoro/detail/operation_cancelled.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/operation_cancelled.h
+macoro,macoro/detail/scoped_task_promise.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/scoped_task_promise.h
+macoro,macoro/detail/stop_callback.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_callback.h
+macoro,macoro/detail/stop_source.cpp,MIT 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_source.cpp
+macoro,macoro/detail/stop_source.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_source.h
+macoro,macoro/detail/stop_state.cpp,MIT 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_state.cpp
+macoro,macoro/detail/stop_state.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_state.h
+macoro,macoro/detail/stop_token.cpp,MIT 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_token.cpp
+macoro,macoro/detail/stop_token.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/stop_token.h
+macoro,macoro/detail/when_all_awaitable.h,MIT 声明,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/when_all_awaitable.h
+macoro,macoro/detail/when_all_counter.h,MIT 声明,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/when_all_counter.h
+macoro,macoro/detail/when_all_task.h,MIT 声明,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/when_all_task.h
+macoro,macoro/detail/win32.cpp,MIT 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/win32.cpp
+macoro,macoro/detail/win32.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/win32.h
+macoro,macoro/detail/win32_overlapped_operation.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/detail/win32_overlapped_operation.h
+macoro,macoro/error_code.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/error_code.h
+macoro,macoro/inline_scheduler.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/inline_scheduler.h
+macoro,macoro/macros.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/macros.h
+macoro,macoro/macros_undef.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/macros_undef.h
+macoro,macoro/manual_reset_event.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/manual_reset_event.h
+macoro,macoro/optional.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/optional.h
+macoro,macoro/result.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/result.h
+macoro,macoro/sequence_barrier.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sequence_barrier.h
+macoro,macoro/sequence_mpsc.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sequence_mpsc.h
+macoro,macoro/sequence_range.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sequence_range.h
+macoro,macoro/sequence_spsc.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sequence_spsc.h
+macoro,macoro/sequence_traits.h,MIT 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sequence_traits.h
+macoro,macoro/start_on.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/start_on.h
+macoro,macoro/stop.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/stop.h
+macoro,macoro/sync_wait.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/sync_wait.h
+macoro,macoro/take_until.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/take_until.h
+macoro,macoro/task.h,MIT 声明,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/task.h
+macoro,macoro/thread_pool.cpp,待核，未检出许可头,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/thread_pool.cpp
+macoro,macoro/thread_pool.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/thread_pool.h
+macoro,macoro/timeout.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/timeout.h
+macoro,macoro/trace.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/trace.h
+macoro,macoro/transfer_to.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/transfer_to.h
+macoro,macoro/type_traits.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/type_traits.h
+macoro,macoro/variant.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/variant.h
+macoro,macoro/when_all.h,MIT 声明,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/when_all.h
+macoro,macoro/when_all_scope.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/when_all_scope.h
+macoro,macoro/wrap.h,待核，未检出许可头,相同,是,https://github.com/ladnir/macoro/blob/6869ffa31f9e94211815f9fc3921d2a924ab8646/macoro/wrap.h
+bitpolymul,bitpolymul/bc.cpp,LGPL 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bc.cpp
+bitpolymul,bitpolymul/bc.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bc.h
+bitpolymul,bitpolymul/bc_to_gen_code.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bc_to_gen_code.h
+bitpolymul,bitpolymul/bc_to_lch_gen_code.cpp,LGPL 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bc_to_lch_gen_code.cpp
+bitpolymul,bitpolymul/bc_to_mono_gen_code.cpp,LGPL 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bc_to_mono_gen_code.cpp
+bitpolymul,bitpolymul/bitmat_prod.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bitmat_prod.h
+bitpolymul,bitpolymul/bitpolymul.cpp,待核，未检出许可头,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bitpolymul.cpp
+bitpolymul,bitpolymul/bitpolymul.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bitpolymul.h
+bitpolymul,bitpolymul/bpmDefines.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/bpmDefines.h
+bitpolymul,bitpolymul/btfy.cpp,LGPL 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/btfy.cpp
+bitpolymul,bitpolymul/btfy.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/btfy.h
+bitpolymul,bitpolymul/encode.cpp,LGPL 声明,未安装,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/encode.cpp
+bitpolymul,bitpolymul/encode.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/encode.h
+bitpolymul,bitpolymul/gf2128_cantor_iso.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/gf2128_cantor_iso.h
+bitpolymul,bitpolymul/gf264_cantor_iso.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/gf264_cantor_iso.h
+bitpolymul,bitpolymul/gfext_aesni.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/gfext_aesni.h
+bitpolymul,bitpolymul/ska.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/ska.h
+bitpolymul,bitpolymul/transpose.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/transpose.h
+bitpolymul,bitpolymul/transpose_bit.h,待核，未检出许可头,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/transpose_bit.h
+bitpolymul,bitpolymul/trunc_btfy_tab.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/trunc_btfy_tab.h
+bitpolymul,bitpolymul/trunc_btfy_tab_64.h,LGPL 声明,相同,未在应用 .o.d 中列出,https://github.com/ladnir/bitpolymul/blob/ba351330f397ce758757f7858d5c479f35a340b4/bitpolymul/trunc_btfy_tab_64.h
+macoro,macoro/config.h,构建生成,不适用,是,源树没有同名跟踪文件

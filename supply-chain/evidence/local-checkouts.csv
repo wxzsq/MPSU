@@ -1,0 +1,10 @@
+﻿项目,已核实源码目录 Git HEAD,已跟踪文件变更数,根目录许可文件名（有单独文件仍需逐项核对）
+libOTe,d55867114c78272be7142bd67ebdcb346fec8621,0,LICENSE
+libOTe/cryptoTools,3dfa3a37a061c7db2ab40e8e0239a501f3b9ed5c,0,LICENSE
+coproto,adcfcc47e86190fd26be49d37caefcff9020f6b9,0,LICENSE
+libsodium,778c9cf491fdeeef362512fb964db0943732f275,0,LICENSE
+bitpolymul,ba351330f397ce758757f7858d5c479f35a340b4,0,COPYING / COPYING.LESSER
+macoro,6869ffa31f9e94211815f9fc3921d2a924ab8646,0,未发现独立许可文本
+function2,02ca99831de59c7c3a4b834789260253cace0ced,0,LICENSE.txt
+libdivide,b322221677351ebb11f0a42fe9a9a2794da5bfe5,0,LICENSE.txt
+sparsehash-c11,edd6f1180156e76facc1c0449da245208ab39503,0,LICENSE

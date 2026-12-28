@@ -1,0 +1,5 @@
+PASS  U1  block / bitset / CSV
+PASS  U2  permutation
+PASS  U3  circuit gate counts
+PASS  U4  LowMC round trip
+PASS  U5  share correlation / all roles

@@ -1,0 +1,19 @@
+{
+  "case": "disjoint",
+  "k": 3,
+  "n": 1024,
+  "nt": 1,
+  "expected": 3072,
+  "actual": 3072,
+  "exact": true,
+  "sc_wall_ms": 4.16,
+  "triple_wall_ms": 518.1,
+  "online_wall_ms": 166.4,
+  "p1_end_ms": 120.9,
+  "endpoint_MiB": [
+    0.979485,
+    0.948227,
+    0.916969
+  ],
+  "per_triple_file_bytes": 367104
+}

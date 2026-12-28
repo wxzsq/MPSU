@@ -1,0 +1,19 @@
+{
+  "case": "same",
+  "k": 3,
+  "n": 1024,
+  "nt": 1,
+  "expected": 1024,
+  "actual": 1024,
+  "exact": true,
+  "sc_wall_ms": 4.35,
+  "triple_wall_ms": 528.94,
+  "online_wall_ms": 166.53,
+  "p1_end_ms": 113.2,
+  "endpoint_MiB": [
+    0.979485,
+    0.948227,
+    0.916969
+  ],
+  "per_triple_file_bytes": 367104
+}

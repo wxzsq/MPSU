@@ -1,0 +1,58 @@
+MPSU | 第三方声明 / Third-party notices
+
+GitHub 基线 wxzsq/MPSU @ 3ed5034cd4c90676481048ae22f61319250d8320
+根 LICENSE 为原有 MIT 声明，Copyright (c) 2026 wxzsq。
+各上游文件按各自适用的许可和声明处理。以下来源说明不替代原文。
+
+随源码提供 / Source and data included
+
+1. MPSU  |  https://github.com/lx-1234/MPSU
+   Copyright (c) 2023 lx1234  |  MIT  |  supply-chain/licenses/MPSU-MIT.txt
+   对照作者提交 6fd75783，基线版本修改了 src/mpso/main.cpp、src/mpso/MPSU.cpp 与 src/mpso/MPSU.h。
+   src/common/util.h 原文件第 2 行含公有领域声明，仍予保留。
+
+2. LowMC 实现  |  https://github.com/LowMC/lowmc
+   Copyright (c) 2016 tyti  |  MIT  |  supply-chain/licenses/LowMC-MIT.txt
+   src/lowMC/LowMC.cpp 与 src/lowMC/LowMC.h 首行明确标注改编来源。
+
+3. LowMC 参数表  |  src/lowMC/parameter.h
+   该表的值与 MPC4J adee91f7 及 mobile_psi_cpp 6458cab5 的对应表一致。
+   格式变更说明：将参数表示为 C++ u64 数对。本仓在第 2 行补写来源说明。
+   经核对的历史参考版本不构成对实际取用路径、日期或权属的断言。
+
+   MPC4J  |  https://github.com/alibaba-edu/mpc4j
+   Apache License 2.0  |  supply-chain/licenses/MPC4J-Apache-2.0.txt
+   参考的参数文件未列独立版权人。另保留以下 MIT 声明。
+
+   mobile_psi_cpp / droidCrypto/lowmc
+   Copyright (c) 2016-2018 Graz University of Technology
+   Copyright (c) 2017 Angela Promitzer
+   MIT  |  supply-chain/licenses/mobile-psi-lowmc-MIT.txt
+
+   mobile_psi_cpp  |  https://github.com/contact-discovery/mobile_psi_cpp
+   Copyright (c) 2019-2021 Daniel Kales
+   MIT  |  supply-chain/licenses/mobile-psi-root-MIT.txt
+   参数核对及目录级声明见 supply-chain/parameter-origin.md。
+
+4. volePSI  |  https://github.com/Visa-Research/volepsi
+   Copyright 2022 Visa  |  MIT  |  supply-chain/third-party/volepsi/LICENSE
+   原始文件头保留。内置 README 的论文路径改指上游，论文文件不随仓库提供。
+
+构建时引入 / External build dependencies
+
+本源码仓库不附下列库的源码、目标文件、静态库、程序或镜像。
+以下许可原文供查验。静态链接程序如需对外提供，需单独复核。
+
+- BitPolyMul  |  https://github.com/ladnir/bitpolymul
+  Copyright (C) 2017 Ming-Shing Chen
+  Copyright (C) 2018 Wen-Ding Li
+  LGPL-3.0-or-later。测试程序使用此库，其使用受 LGPL 约束。
+  见 supply-chain/licenses/BitPolyMul-COPYING.txt 和 BitPolyMul-COPYING.LESSER.txt。
+
+- macoro  |  https://github.com/ladnir/macoro
+  部分文件有 Copyright (c) Lewis Baker 和 MIT 声明。
+  cppcoro 上游文本为 Copyright 2017 Lewis Baker，见 supply-chain/licenses/cppcoro-MIT.txt。
+  尚未核实 macoro 整库授权。cppcoro 的许可不能证明 macoro 全部文件获得相同授权。
+
+完整清单见 supply-chain/open_source_compliance.csv。
+使用场景、分发条件和待确认项见 supply-chain/compliance.md。

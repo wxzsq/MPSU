@@ -1,0 +1,15 @@
+src/** -text
+*.cpp -text
+*.h -text
+supply-chain/licenses/** -text
+*.sh text eol=lf
+*.py text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.csv -text
+*.xlsx binary
+*.pdf binary
+*.png binary
+supply-chain/third-party/** -text

@@ -1,0 +1,8 @@
+libbitpolymul.a
+libc_nonshared.a
+libcoproto.a
+libcryptoTools.a
+liblibOTe.a
+libprotocol.a
+libsodium.a
+libvolePSI.a

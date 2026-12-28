@@ -1,2 +1,21 @@
-build/
-libvolepsi/
+# Keep the versioned CMake inputs and scripts in build/.
+/build/*
+!/build/scripts/
+!/build/cmake/
+/libvolepsi/
+/supply-chain/third-party/volepsi/out/
+/supply-chain/third-party/volepsi/thirdparty/sparsehash-c11/
+/supply-chain/third-party/volepsi/thirdparty/log-*
+/CMakeFiles/
+/CMakeCache.txt
+/Testing/
+sc/
+triple/
+*.log
+__pycache__/
+*.py[cod]
+*.gcda
+*.gcno
+core
+core.[0-9]*
+/configs/local.env

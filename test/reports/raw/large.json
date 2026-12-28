@@ -1,0 +1,19 @@
+{
+  "case": "overlap",
+  "k": 3,
+  "n": 16384,
+  "nt": 4,
+  "expected": 16386,
+  "actual": 16386,
+  "exact": true,
+  "sc_wall_ms": 8.51,
+  "triple_wall_ms": 4031.67,
+  "online_wall_ms": 419.12,
+  "p1_end_ms": 361.7,
+  "endpoint_MiB": [
+    14.4477,
+    13.9477,
+    13.4477
+  ],
+  "per_triple_file_bytes": 5840896
+}

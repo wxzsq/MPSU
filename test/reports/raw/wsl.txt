@@ -1,0 +1,36 @@
+WSL 2 | Ubuntu 22.04.5 LTS | preinstalled volePSI | root CMakeLists.txt
+libvolePSI.a SHA-256 5b384bade3762160d7b129862372db440c8d262e55987a4419d4b4004a6695e9
++ bash -n scripts/build_cached.sh
+
++ bash -n scripts/build_native.sh
+
++ bash -n test/coverage/run.sh
+
++ bash -n test/reports/manual-example.sh
+
++ bash scripts/build_cached.sh
+[ 58%] Built target testBeaver
+[100%] Built target main
++ python3 -B test/testcase/test_csv.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+PASS  CSV guard: one valid fixture and nine rejected formats
++ python3 -B test/testcase/run_mpsu.py --exe build/native/main --case overlap
+PASS  overlap   k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=104.6 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
++ python3 -B test/testcase/run_mpsu.py --exe build/native/main --case same
+PASS  same      k=3  n=1024  nt=1  SC=3  triples=6  union=1024  exact=yes
+      P1 end=112.6 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
++ python3 -B test/testcase/run_mpsu.py --exe build/native/main --case disjoint
+PASS  disjoint  k=3  n=1024  nt=1  SC=3  triples=6  union=3072  exact=yes
+      P1 end=114.5 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
++ python3 -B test/testcase/run_mpsu.py --exe build/native/main --case high
+PASS  high      k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=108.0 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
++ python3 -B test/testcase/run_mpsu.py --exe build/native/main --lg 14 --threads 4
+PASS  overlap   k=3  n=16384  nt=4  SC=3  triples=6  union=16386  exact=yes
+      P1 end=381.9 ms  P1/P2/P3 MiB=14.4477/13.9477/13.4477
+PASS  staged project check

@@ -1,0 +1,10 @@
+Label                    Time (ms)  diff (ms)
+__________________________________
+init                           0.0      0.042
+generate baseOT done          19.8     19.768  ******
+expand done                  159.2    139.342  **********
+
+P1 comm cost  = 0.124 MB
+numTriplesSbox = 614400
+numTriplesComp = 119808
+P2 comm cost  = 0.0547562 MB

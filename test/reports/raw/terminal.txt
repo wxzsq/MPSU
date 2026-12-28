@@ -1,0 +1,6 @@
++ python3 -B test/testcase/run_mpsu.py
+PASS  overlap   k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=114.0 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
++ python3 -B test/testcase/run_mpsu.py --lg 14 --threads 4
+PASS  overlap   k=3  n=16384  nt=4  SC=3  triples=6  union=16386  exact=yes
+      P1 end=364.8 ms  P1/P2/P3 MiB=14.4477/13.9477/13.4477

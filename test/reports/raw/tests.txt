@@ -1,0 +1,10 @@
+PASS  overlap   k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=115.1 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
+PASS  same      k=3  n=1024  nt=1  SC=3  triples=6  union=1024  exact=yes
+      P1 end=113.2 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
+PASS  disjoint  k=3  n=1024  nt=1  SC=3  triples=6  union=3072  exact=yes
+      P1 end=120.9 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
+PASS  high      k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=112.0 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
+PASS  overlap   k=3  n=16384  nt=4  SC=3  triples=6  union=16386  exact=yes
+      P1 end=361.7 ms  P1/P2/P3 MiB=14.4477/13.9477/13.4477

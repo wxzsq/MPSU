@@ -1,0 +1,23 @@
+ctest --test-dir build/native --output-on-failure
+Internal ctest changing into directory: ./build/native
+Test project ./build/native
+    Start 1: unit
+1/8 Test #1: unit .............................   Passed    0.03 sec
+    Start 2: components
+2/8 Test #2: components .......................   Passed    3.71 sec
+    Start 3: csv-format
+3/8 Test #3: csv-format .......................   Passed    0.05 sec
+    Start 4: mpsu-overlap
+4/8 Test #4: mpsu-overlap .....................   Passed    1.23 sec
+    Start 5: mpsu-same
+5/8 Test #5: mpsu-same ........................   Passed    1.22 sec
+    Start 6: mpsu-disjoint
+6/8 Test #6: mpsu-disjoint ....................   Passed    1.25 sec
+    Start 7: mpsu-high
+7/8 Test #7: mpsu-high ........................   Passed    1.19 sec
+    Start 8: mpsu-large
+8/8 Test #8: mpsu-large .......................   Passed    5.95 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =  14.64 sec

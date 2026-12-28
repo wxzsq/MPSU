@@ -1,0 +1,16 @@
+MPSU $ wc -l test/testcase/csv-1024/P*.csv
+  1024 test/testcase/csv-1024/P1.csv
+  1024 test/testcase/csv-1024/P2.csv
+  1024 test/testcase/csv-1024/P3.csv
+  3072 total
+MPSU $ head -n 3 test/testcase/csv-1024/P1.csv
+00000000000000000000000000000000
+00000000000000000000000000000001
+00000000000000000000000000000002
+
+MPSU $ python3 -B test/testcase/run_mpsu.py
+PASS  overlap   k=3  n=1024  nt=1  SC=3  triples=6  union=1026  exact=yes
+      P1 end=193.2 ms  P1/P2/P3 MiB=0.979485/0.948227/0.916969
+MPSU $ python3 -B test/testcase/run_mpsu.py --lg 14 --threads 4
+PASS  overlap   k=3  n=16384  nt=4  SC=3  triples=6  union=16386  exact=yes
+      P1 end=599.3 ms  P1/P2/P3 MiB=14.4477/13.9477/13.4477
