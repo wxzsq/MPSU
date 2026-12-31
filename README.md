@@ -2,9 +2,11 @@
 
 三方各提供一份等长、内部无重复的集合。计算结束后，P1 获得去重并集，P2 与 P3 只输出运行状态。示例使用 Linux 同机三进程和合成数据，适用于组件集成与功能核对。P1 会打印明文结果，请在隔离的测试环境运行。
 
-[系统架构](docs/overall_architecture.pdf) · [模块设计](docs/module-design/mpsu.md) · [实际接口](docs/interface-design/mpsu.md) · [部署手册](docs/deployment_guide.md) · [调用示例](docs/user_manual.md) · [测试报告](test/reports/README.md)
+[总体架构](docs/overall_architecture.md) · [核心模块与源码](docs/module-design/mpsu.md) · [实际接口](docs/interface-design/mpsu.md) · [部署手册](docs/deployment_guide.md) · [调用示例](docs/user_manual.md) · [测试报告](test/reports/README.md)
 
-![三方角色、离线准备与并集输出](docs/assets/architecture.png)
+![MPSU 逻辑架构，展示调用方、接入与编排、离线准备、在线协议和基础支撑](docs/assets/architecture.png)
+
+[总体架构 PDF](docs/overall_architecture.pdf) · [核心模块设计 PDF](docs/module-design/mpsu.pdf)
 
 ## 快速验证
 
