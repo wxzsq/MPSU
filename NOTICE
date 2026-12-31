@@ -46,13 +46,13 @@ GitHub 基线 wxzsq/MPSU @ 3ed5034cd4c90676481048ae22f61319250d8320
 - BitPolyMul  |  https://github.com/ladnir/bitpolymul
   Copyright (C) 2017 Ming-Shing Chen
   Copyright (C) 2018 Wen-Ding Li
-  LGPL-3.0-or-later。测试程序使用此库，其使用受 LGPL 约束。
+  LGPL-3.0-or-later。现有测试程序静态链接此库。BitPolyMul 是当前唯一不符合本项目依赖要求的组件。
   见 supply-chain/licenses/BitPolyMul-COPYING.txt 和 BitPolyMul-COPYING.LESSER.txt。
 
 - macoro  |  https://github.com/ladnir/macoro
   部分文件有 Copyright (c) Lewis Baker 和 MIT 声明。
   cppcoro 上游文本为 Copyright 2017 Lewis Baker，见 supply-chain/licenses/cppcoro-MIT.txt。
-  尚未核实 macoro 整库授权。cppcoro 的许可不能证明 macoro 全部文件获得相同授权。
+  本项目已确认可使用 macoro 0.1.2（6869ffa3）。上述 MIT 声明仅覆盖有相应来源依据的文件。
 
 完整清单见 supply-chain/open_source_compliance.csv。
-使用场景、分发条件和待确认项见 supply-chain/compliance.md。
+项目使用结论、分发条件和 BitPolyMul 处理要求见 supply-chain/compliance.md。

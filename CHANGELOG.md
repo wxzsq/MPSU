@@ -10,6 +10,7 @@
 
 ### 变更
 
+- 更新第三方依赖使用结论。macoro 已确认可用，BitPolyMul 是当前唯一不符合项目要求的依赖。构建配置保持不变。
 - 应用源文件整合到 `src/`，测试源文件归入 `test/testcase/`。内置 volePSI 移入 `supply-chain/third-party/volepsi/`，其自述中的论文改为上游链接。
 - 构建脚本统一从 `build/scripts/` 调用。已有安装前缀的原生构建默认输出到 `build/native/`。容器配置位于 `deploy/`。
 - 将源码的跨目录头文件引用统一交给 CMake 处理，补充参数文件的来源说明。协议参数及原有命令行接口未变。

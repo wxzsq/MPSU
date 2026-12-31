@@ -38,6 +38,7 @@ ctest --test-dir build/native --output-on-failure
 - 使用 `-psu` 读取 CSV。每行 32 个十六进制字符，前 16 个为零。离线命令也应传 `-in`。在线示例显式启用 `-genBase`，禁止模拟三元组回退。详见[参数与异常处理](docs/interface-design/mpsu.md)。
 - 其他三个协议入口使用内部测试集合。当前的外部 CSV 验证只覆盖 `-psu`。查看[测试范围](test/reports/README.md)和[覆盖率](test/coverage/README.md)。
 - [代码评审 PDF](docs/code_review.pdf) · [评审说明](docs/code_review.md) · [编码约定](docs/coding_standard.md) · [变更记录](CHANGELOG.md)
+- 本项目已确认可使用 macoro。当前唯一不符合项目要求的依赖是 BitPolyMul，现有构建仍静态链接该库。详见[依赖处理要求](supply-chain/compliance.md)。
 - [第三方清单 CSV](supply-chain/open_source_compliance.csv) · [Excel](supply-chain/open_source_compliance.xlsx) · [分发说明](supply-chain/compliance.md) · [许可证](LICENSE) · [版权声明](NOTICE)
 
 ## 参考

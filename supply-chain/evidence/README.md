@@ -6,6 +6,7 @@
 
 - [许可索引](license-index.csv)使用上游 Git blob ID 识别文件，使用 SHA-256 校验本地副本。Boost 与 function2 的固定版许可原文相同，索引的两行指向同一份文件。MPC4J 许可原文已与其固定提交的结尾换行方式统一。
 - [源码目录](local-checkouts.csv)使用 `git rev-parse HEAD` 和 `git --no-optional-locks status --porcelain -uno` 记录。工作树无已跟踪改动不能排除未跟踪文件，也不等于二进制构建来源证明。
+- 文件头检查保留采集时的原文。其中“待核，未检出许可头”描述单个文件的扫描结果。项目已确认可使用 macoro，当前唯一不符合要求的依赖为 BitPolyMul，详见[项目使用结论](../compliance.md)。
 - [逐文件记录](header-audit.csv)检查固定版 macoro、bitpolymul 库目录内已跟踪 .h/.cpp 的开头，结合上游文件核对许可。已安装同路径文件用字节比较，未安装的 .cpp 不据此判断使用情况。`config.h` 由构建生成。文件是否进入本项目翻译单元以 .o.d 为准，第三方预编译库内部依赖可能不会出现在这些记录中。
 
 ## 在独立副本生成链接证据
